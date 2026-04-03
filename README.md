@@ -22,6 +22,18 @@
 
 OpenSearch is an open-source, enterprise-grade search and observability suite that brings order to unstructured data at scale.
 
+## Project Description
+
+OpenSearch is a community-driven, Apache 2.0-licensed open-source search and analytics engine derived from Apache Lucene. It provides a distributed, multitenant-capable full-text search engine with an HTTP web interface and schema-free JSON documents. OpenSearch supports a wide range of use cases including:
+
+- **Log Analytics** — Ingest, search, and visualize logs from applications and infrastructure.
+- **Full-Text Search** — Build powerful search experiences with relevance tuning, autocomplete, and multilingual support.
+- **Application & Business Analytics** — Analyze and aggregate data to derive actionable insights.
+- **Observability** — Monitor and troubleshoot applications with distributed tracing, metrics, and log correlation.
+- **Security Analytics** — Detect threats and anomalies using built-in security analytics capabilities.
+
+OpenSearch includes a data store and search engine (OpenSearch), a visualization and user interface (OpenSearch Dashboards), and a data collection and processing pipeline (Data Prepper). The project is developed and maintained by a vibrant open-source community and is designed to be highly extensible through its plugin architecture.
+
 ## Project Resources
 
 * [Project Website](https://opensearch.org/)
